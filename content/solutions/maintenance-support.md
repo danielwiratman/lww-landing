@@ -5,7 +5,7 @@ order: 5
 icon: wrench
 product:
   name: Service & Maintenance
-  image: /img/solutions/product-maintenance.webp
+  image: /img/products/service-maintenance/engineer-with-power-analyzer.webp
 shortDescription: >-
   Layanan pemeliharaan preventif, korektif, dan dukungan SLA untuk operasional
   optimal.

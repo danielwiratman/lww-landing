@@ -1,8 +1,7 @@
 ---
-title: "Rectifier / DC Power System"
+title: "Rectifier"
 slug: "rectifier"
 order: 2
-category: "Critical Power Systems"
 description: "A rectifier is a device that converts alternating current into direct current. As the technology matures, the device is equipped with various features such as control and monitoring functions and alarms that assist operation and maintenance."
 features:
   - "Control panel with LCD display"

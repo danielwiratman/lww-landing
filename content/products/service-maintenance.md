@@ -2,7 +2,6 @@
 title: "Service & Maintenance Support"
 slug: "service-maintenance"
 order: 13
-category: "Services"
 description: "Limawira menyediakan layanan Service & Maintenance Support untuk memastikan seluruh infrastruktur dan sistem pelanggan tetap beroperasi secara optimal. Layanan kami mencakup preventive maintenance, corrective maintenance, troubleshooting, emergency support, health check, penggantian suku cadang, serta kontrak pemeliharaan berkala dengan SLA yang disesuaikan dengan kebutuhan pelanggan."
 specs:
   - label: "Preventive Maintenance"

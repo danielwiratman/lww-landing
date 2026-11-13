@@ -298,9 +298,9 @@ node scripts/import-products.mjs
 ```
 
 The script normalises the heterogeneous pack JSON into one uniform document
-(title, slug, order, category, brand, description, features, specs, images,
-datasheet), converts the photography to WebP under `public/img/products/`,
-extracts the matching product page of the company profile into
+(title, slug, order, brand, description, features, specs, images, datasheet),
+converts the photography to WebP under `public/img/products/`, extracts the
+matching product page of the company profile into
 `public/img/products/datasheets/`, and writes both language versions. Commit
 the content **and** the assets together.
 

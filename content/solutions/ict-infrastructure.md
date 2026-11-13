@@ -4,15 +4,15 @@ slug: ict-infrastructure
 order: 3
 icon: network
 product:
-  name: Monitoring System & Sensor
-  image: /img/solutions/product-monitoring.webp
+  name: Server, Storage, dan Monitoring
+  image: /img/solutions/product-server.webp
 shortDescription: >-
   Solusi IT terintegrasi — server, jaringan, cloud, dan keamanan siber untuk
   transformasi digital.
 hero:
   heading: IT Infrastructure Solutions
-  tagline: 'Server, jaringan, cloud, dan keamanan siber dalam satu solusi terintegrasi'
-  image: /img/solutions/product-monitoring.webp
+  tagline: 'Server, storage, dan monitoring dalam satu solusi terintegrasi'
+  image: /img/solutions/product-server.webp
 description: >-
   Limawira menyediakan solusi IT yang terintegrasi untuk membantu organisasi
   membangun infrastruktur TI yang modern, aman, dan andal. Dengan pengalaman

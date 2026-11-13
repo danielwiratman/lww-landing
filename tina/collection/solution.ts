@@ -36,14 +36,14 @@ const Solution: Collection = {
     iconField(),
     {
       type: 'object',
-      label: 'Produk contoh',
+      label: 'Kartu solusi',
       name: 'product',
       ui: {
-        description: 'Satu produk dari katalog yang ditampilkan sebagai foto di kartu solusi di beranda.',
+        description: 'Gambar dan subjudul yang ditampilkan pada kartu solusi di beranda dan halaman Produk & Solusi.',
       },
       fields: [
-        { type: 'string', label: 'Nama produk', name: 'name' },
-        { type: 'image', label: 'Foto produk', name: 'image' },
+        { type: 'string', label: 'Subjudul kartu', name: 'name' },
+        { type: 'image', label: 'Gambar kartu', name: 'image' },
       ],
     },
     { type: 'string', label: 'Deskripsi singkat (untuk kartu)', name: 'shortDescription', ui: { component: 'textarea' } },

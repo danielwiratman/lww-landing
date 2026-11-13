@@ -2,7 +2,6 @@
 title: "Energy Monitoring"
 slug: "energy-monitoring"
 order: 7
-category: "Monitoring & Management"
 description: "Untuk mengetahui dan memantau daya listrik yang sedang digunakan, diperlukan perangkat energy monitoring. Perangkat ini berbentuk piranti lunak dan piranti keras dimana piranti keras dipasang pada perangkat yang akan dimonitor, sedangkan piranti lunak dipasang pada komputer yang digunakan untuk menampilkan dan mengumpulkan data dari piranti keras yang telah dipasang."
 features:
   - "Converter unit (RS-485 bus to the meters)"

@@ -2,7 +2,6 @@
 title: "Energy Monitoring"
 slug: "energy-monitoring"
 order: 7
-category: "Monitoring & Management"
 description: "To measure and monitor the electrical power being consumed you need an energy-monitoring system. It consists of hardware and software: the hardware is installed on the equipment to be monitored, while the software runs on the computer used to display and collect data from that hardware."
 features:
   - "Converter unit (RS-485 bus to the meters)"

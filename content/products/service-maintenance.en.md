@@ -2,7 +2,6 @@
 title: "Service & Maintenance Support"
 slug: "service-maintenance"
 order: 13
-category: "Services"
 description: "Limawira provides Service & Maintenance Support to keep the customer's entire infrastructure and systems operating optimally. The service covers preventive maintenance, corrective maintenance, troubleshooting, emergency support, health checks, spare-part replacement, and periodic maintenance contracts with SLAs tailored to the customer's needs."
 specs:
   - label: "Preventive Maintenance"

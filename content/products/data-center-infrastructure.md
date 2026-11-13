@@ -2,7 +2,6 @@
 title: "Data Center Infrastructure Design & Installation"
 slug: "data-center-infrastructure"
 order: 10
-category: "Data Center Infrastructure"
 description: "Perangkat IT Data Center diantaranya: Rak server, server, storage, perangkat jaringan dan keamanan jaringan, dan perangkat pendukung IT lainnya."
 specs:
   - label: "IT Equipment"

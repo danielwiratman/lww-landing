@@ -2,7 +2,6 @@
 title: "Environmental / Sensor Monitoring System"
 slug: "monitoring-system"
 order: 11
-category: "Monitoring & Management"
 description: "Standard, manual supervision should no longer be performed in a modern era. Technology has advanced so far that monitoring can now be faster and easier with the help of tools, without having to walk around the building to check."
 features:
   - "Portal — mobile/tablet access to the dashboard"

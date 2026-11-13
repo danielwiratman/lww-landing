@@ -2,7 +2,6 @@
 title: "Environmental / Sensor Monitoring System"
 slug: "monitoring-system"
 order: 11
-category: "Monitoring & Management"
 description: "Pengawasan standar dan manual memang sudah seharusnya tidak lagi dilakukan pada era modern seperti saat ini. Teknologi yang berkembang begitu pesat membuat cara pengawasan dapat lebih cepat dan mudah dengan bantuan alat, tanpa perlu berkeliling kantor untuk melakukan pengecekan."
 features:
   - "Portal — mobile/tablet access to the dashboard"

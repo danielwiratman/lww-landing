@@ -2,7 +2,6 @@
 title: "Data Center Infrastructure Design & Installation"
 slug: "data-center-infrastructure"
 order: 10
-category: "Data Center Infrastructure"
 description: "Data centre IT equipment includes: server racks, servers, storage, network and network-security devices, and other supporting IT equipment."
 specs:
   - label: "IT Equipment"
