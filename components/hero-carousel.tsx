@@ -19,6 +19,23 @@ type Props = {
 
 const DEFAULT_INTERVAL = 6000;
 
+function CaptionText({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/(\*[^*]+\*)/g).map((part, index) => {
+        const highlight = part.startsWith('*') && part.endsWith('*');
+        const content = highlight ? part.slice(1, -1) : part;
+        if (!content) return null;
+        return (
+          <span key={`${index}-${content}`} className={highlight ? 'text-brand-300' : 'text-white'}>
+            {content}
+          </span>
+        );
+      })}
+    </>
+  );
+}
+
 export function HeroCarousel({ slides, interval, label = 'Galeri hero', className = '' }: Props) {
   const total = slides.length;
   const [index, setIndex] = useState(0);
@@ -102,7 +119,7 @@ export function HeroCarousel({ slides, interval, label = 'Galeri hero', classNam
             {loaded.includes(slideIndex) ? (
               <Image
                 src={slide.image}
-                alt={slide.alt ?? slide.caption ?? ''}
+                alt={(slide.alt ?? slide.caption ?? '').replaceAll('*', '')}
                 fill
                 sizes='(max-width: 1024px) 100vw, 600px'
                 className='object-cover'
@@ -111,8 +128,10 @@ export function HeroCarousel({ slides, interval, label = 'Galeri hero', classNam
               />
             ) : null}
             {slide.caption ? (
-              <div className='absolute inset-x-0 bottom-0 p-5 pb-12 bg-gradient-to-t from-black/85 via-black/35 to-transparent pointer-events-none'>
-                <p className='text-white text-base md:text-lg font-semibold drop-shadow-sm'>{slide.caption}</p>
+              <div className='absolute inset-x-0 bottom-0 p-5 pb-12 bg-gradient-to-t from-black/90 via-black/55 to-transparent pointer-events-none'>
+                <p className='text-xl md:text-2xl lg:text-3xl font-extrabold italic tracking-tight drop-shadow-[0_1px_2px_rgba(0,0,0,0.95),0_4px_16px_rgba(0,0,0,0.75)]'>
+                  <CaptionText text={slide.caption} />
+                </p>
               </div>
             ) : null}
           </div>
