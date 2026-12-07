@@ -56,21 +56,21 @@ export function AwardsView({ tina, locale }: Props) {
       {page.certifications?.length ? (
         <section className='container-x py-12'>
           <h2 className='text-2xl md:text-3xl font-bold mb-6'>{page.certificationsHeading ?? 'Standards & Certifications'}</h2>
-          <ul className='grid sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+          <ul className='grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4'>
             {(page.certifications ?? [])
               .filter((cert): cert is NonNullable<typeof cert> => Boolean(cert))
               .map((cert) => (
-                <li key={cert.name} className='card p-7'>
+                <li key={cert.name} className='card p-5'>
                   {cert.image ? (
-                    <div className='h-20 w-20 rounded-lg border border-line bg-white flex items-center justify-center p-2 mb-5'>
-                      <Image src={cert.image} alt={cert.name} width={72} height={72} className='h-full w-full object-contain' />
+                    <div className='h-16 w-16 rounded-lg border border-line bg-white flex items-center justify-center p-2 mb-4'>
+                      <Image src={cert.image} alt={cert.name} width={64} height={64} className='h-full w-full object-contain' />
                     </div>
                   ) : (
                     <div className='w-12 h-12 rounded-md bg-brand-50 text-brand flex items-center justify-center mb-4'>
                       <Icon name='badge' className='w-6 h-6' />
                     </div>
                   )}
-                  <h3 className='text-lg font-bold mb-1'>{cert.name}</h3>
+                  <h3 className='text-base font-bold mb-1'>{cert.name}</h3>
                   {cert.description ? <p className='text-sm text-ink-muted mb-3'>{cert.description}</p> : null}
                   {cert.issuedBy ? <p className='text-xs uppercase tracking-wider text-brand font-semibold'>{cert.issuedBy}</p> : null}
                 </li>

@@ -10,7 +10,7 @@ hero:
 intro: >-
   Lima area praktik kami mencakup siklus hidup lengkap infrastruktur digital dan
   sistem critical power — mulai dari desain dan pembangunan hingga pemeliharaan
-  jangka panjang. Setiap pengerjaan dipimpin oleh engineer bersertifikat dan
+  jangka panjang. Setiap pekerjaan dipimpin oleh engineer bersertifikat dan
   didukung oleh layanan nationwide 24/7.
 catalogHeading: Product Catalog
 catalogIntro: >-

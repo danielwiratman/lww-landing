@@ -15,7 +15,7 @@ story:
     title: Berdiri di Jakarta
     description: >-
       Didirikan oleh lima profesional muda dengan keahlian di bidang Teknik
-      Mesin dan Elektrikal, Limawira Wisesa memulai perjalanannya dengan
+      Mesin dan Elektrikal, PT. Limawira Wisesa memulai perjalanannya dengan
       menyediakan layanan engineering berkualitas tinggi. Seiring dengan
       perkembangan teknologi yang pesat dan tuntutan pelanggan yang semakin
       kompleks, perusahaan terus mengembangkan kapabilitasnya untuk menghadirkan
@@ -23,7 +23,7 @@ story:
   - year: '1990'
     title: Memasuki Industri Critical Power
     description: >-
-      Limawira Wisesa memasuki industri Critical Power dan menjadi distributor
+      PT. Limawira Wisesa memasuki industri Critical Power dan menjadi distributor
       eksklusif sistem Uninterruptible Power Supply (UPS) Exide Electronics USA
       di Indonesia. Tonggak ini membangun reputasi kuat perusahaan dalam
       menghadirkan solusi proteksi daya yang andal untuk lingkungan
@@ -32,7 +32,7 @@ story:
     title: Infrastruktur ICT
     description: >-
       Menyadari meningkatnya permintaan akan sistem informasi dan komunikasi
-      terintegrasi, Limawira Wisesa memperluas keahliannya ke Infrastruktur ICT
+      terintegrasi, PT. Limawira Wisesa memperluas keahliannya ke Infrastruktur ICT
       dengan memperkenalkan solusi enterprise networking dan structured cabling
       dari produsen global terkemuka, termasuk Allied Telesyn, Panduit, Alcatel,
       dan AdventNet. Ekspansi strategis ini memungkinkan perusahaan menyediakan
@@ -41,7 +41,7 @@ story:
   - year: '2005'
     title: Divisi R&D Internal
     description: >-
-      Didorong oleh komitmen terhadap inovasi, Limawira Wisesa membangun Divisi
+      Didorong oleh komitmen terhadap inovasi, PT. Limawira Wisesa membangun Divisi
       Penelitian & Pengembangan sendiri dengan workshop dan fasilitas pengujian
       khusus. Investasi ini memungkinkan perusahaan merancang serta memproduksi
       sistem proteksi elektrikal khusus sesuai kebutuhan unik pelanggan, sambil
@@ -50,7 +50,7 @@ story:
   - year: Saat Ini
     title: System Integrator Menyeluruh
     description: >-
-      Saat ini, Limawira Wisesa telah berkembang menjadi System Integrator
+      Saat ini, PT. Limawira Wisesa telah berkembang menjadi System Integrator
       menyeluruh, menghadirkan solusi end-to-end yang mencakup konsultasi,
       desain engineering, pengadaan, instalasi, pengujian & commissioning,
       pemeliharaan, hingga layanan managed support. Keahlian kami meliputi Data

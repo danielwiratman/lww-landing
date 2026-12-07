@@ -19,7 +19,7 @@ export function SolutionCard({ solution, href, learnMoreLabel }: Props) {
             alt={solution.product.name ?? solution.title}
             fill
             sizes='(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'
-            className='object-contain p-4 transition group-hover:scale-[1.03]'
+            className='object-cover transition group-hover:scale-[1.03]'
           />
         ) : (
           <div className='absolute inset-0 flex items-center justify-center text-brand'>

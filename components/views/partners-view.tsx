@@ -57,7 +57,7 @@ export function PartnersView({ tina, clientNames, locale }: Props) {
             <div className='max-w-2xl'>
               <p className='text-sm font-semibold tracking-[0.2em] uppercase text-brand-200 mb-3'>{page.clients.heading ?? (isID ? 'Pelanggan' : 'Clients')}</p>
               <h2 className='text-3xl md:text-4xl font-bold text-balance'>
-                {isID ? `Di dipercaya oleh ${page.clients.count} pelanggan di seluruh Indonesia` : `Trusted by ${page.clients.count} clients across Indonesia`}
+                {isID ? `Dipercaya oleh ${page.clients.count} pelanggan di seluruh Indonesia` : `Trusted by ${page.clients.count} clients across Indonesia`}
               </h2>
               {page.clients.blurb ? <p className='mt-4 text-brand-100/90 max-w-2xl'>{page.clients.blurb}</p> : null}
             </div>

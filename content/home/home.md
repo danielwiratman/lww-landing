@@ -76,7 +76,7 @@ partners:
 clients:
   title: Pelanggan Kami
   subtitle: >-
-    Di dipercaya oleh instansi pemerintah, badan usaha, dan perusahaan nasional
+    Dipercaya oleh instansi pemerintah, badan usaha, dan perusahaan nasional
     di seluruh Indonesia.
 cta:
   eyebrow: Siap memulai?

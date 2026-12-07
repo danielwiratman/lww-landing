@@ -32,7 +32,7 @@ export function SiteHeader({ global, locale }: Props) {
       <div className='container-x flex items-center justify-between h-20'>
         <Link href='/' className='flex items-center gap-3 shrink-0'>
           {}
-          <img src='/img/lww-logo.jpg' alt={global?.site?.name ?? 'PT Limawira Wisesa'} className='h-11 w-auto' />
+          <img src='/img/lww-logo-cropped.jpg' alt={global?.site?.name ?? 'PT Limawira Wisesa'} className='h-11 w-auto mr-3' />
         </Link>
 
         <ul className='hidden lg:flex items-center gap-1 text-sm font-semibold text-ink shrink-0'>

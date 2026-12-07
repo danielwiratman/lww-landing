@@ -11,7 +11,7 @@ intro: >-
   Sistem manajemen kami tersertifikasi sesuai standar yang diakui secara
   internasional, dan karya kami telah diakui oleh lembaga industri di seluruh
   Indonesia. Pengakuan ini memberi keyakinan kepada pelanggan bahwa setiap
-  pengerjaan kami memenuhi standar mutu, keamanan, dan keselamatan yang telah
+  pekerjaan kami memenuhi standar mutu, keamanan, dan keselamatan yang telah
   diaudit.
 awards:
   - name: Government Sector Partner of 2025
@@ -20,21 +20,18 @@ awards:
       Partner Summit 2026.
     images:
       - image: /img/awards/40.png
-      - image: /img/awards/41.jpeg
       - image: /img/awards/45.png
   - name: Most Valuable Partner 2022 — The Rising Star
     description: >-
       Penghargaan dari Alfa Siber Teknologi atas kontribusi kami dalam
       pengembangan bisnis dan adopsi solusi di pasar Indonesia.
     images:
-      - image: /img/awards/42.jpeg
       - image: /img/awards/44.png
   - name: Fujitsu SELECT Partner 2013
     description: >-
       Status SELECT Partner dari Fujitsu yang mengakui kapabilitas kami dalam
       menjual, mendesain, dan mendukung solusi enterprise Fujitsu.
     images:
-      - image: /img/awards/43.jpeg
       - image: /img/awards/46.png
 certifications:
   - name: 'ISO 9001:2015'

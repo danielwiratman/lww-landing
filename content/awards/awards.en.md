@@ -19,21 +19,18 @@ awards:
       Partner Summit 2026.
     images:
       - image: /img/awards/40.png
-      - image: /img/awards/41.jpeg
       - image: /img/awards/45.png
   - name: Most Valuable Partner 2022 — The Rising Star
     description: >-
       Award from Alfa Siber Teknologi for our contribution to business
       development and solution adoption in the Indonesian market.
     images:
-      - image: /img/awards/42.jpeg
       - image: /img/awards/44.png
   - name: Fujitsu SELECT Partner 2013
     description: >-
       SELECT Partner status from Fujitsu, recognising our capability to sell,
       design, and support Fujitsu enterprise solutions.
     images:
-      - image: /img/awards/43.jpeg
       - image: /img/awards/46.png
 certifications:
   - name: 'ISO 9001:2015'

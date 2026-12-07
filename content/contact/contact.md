@@ -11,7 +11,7 @@ intro: >-
 channels:
   - icon: pin
     label: Kunjungi kami
-    value: 'Graha Mas Pemuda Blok AA No.15-17, Jalan Pemuda, Jakarta Timur, 13220'
+    value: 'Graha Mas Pemuda Blok AA No.15, Jalan Pemuda, Jakarta Timur, 13220'
     url: 'https://maps.google.com/?q=Graha+Mas+Pemuda+Blok+AA+Jakarta+Timur'
   - icon: phone
     label: Telepon kami
@@ -23,14 +23,12 @@ channels:
     url: 'https://wa.me/6281234567890'
   - icon: mail
     label: Email
-    value: info@limawira.co.id
-    url: 'mailto:info@limawira.co.id'
+    value: info@limawira.com
+    url: 'mailto:info@limawira.com'
 hours:
   - day: Senin – Jumat
     time: '08:00 – 17:00 WIB'
-  - day: Sabtu
-    time: '08:00 – 13:00 WIB'
-  - day: Minggu & hari libur nasional
+  - day: Sabtu, Minggu & hari libur nasional
     time: Tutup (dukungan 24/7 untuk pelanggan SLA)
 form:
   submitLabel: Kirim pesan

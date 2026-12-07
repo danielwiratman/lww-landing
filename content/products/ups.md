@@ -2,7 +2,7 @@
 title: "Uninterruptible Power Supply (UPS)"
 slug: "ups"
 order: 1
-brand: "Remingtons (flagship, own brand)"
+brand: "Remingtons (flagship)"
 description: "Uninterruptible Power Supply (UPS) adalah suatu alat penyimpan daya listrik yang dapat digunakan saat terjadi mati listrik dari sumber utama. UPS juga memiliki banyak fungsi lain, seperti menstabilkan tegangan listrik, filter dari beberapa gangguan listrik dan beberapa fungsi spesifik lainnya."
 features:
   - "Line Interactive UPS"

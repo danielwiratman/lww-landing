@@ -15,7 +15,7 @@ story:
     title: Founded in Jakarta
     description: >-
       Founded in 1985 by five young professionals with expertise in Mechanical
-      and Electrical Engineering, Limawira Wisesa began its journey by providing
+      and Electrical Engineering, PT. Limawira Wisesa began its journey by providing
       high-quality engineering services. As technology rapidly evolved and
       customer demands became increasingly complex, the company continuously
       expanded its capabilities to deliver integrated infrastructure solutions
@@ -23,7 +23,7 @@ story:
   - year: '1990'
     title: Entering the Critical Power Industry
     description: >-
-      Limawira Wisesa entered the Critical Power industry and became the
+      PT. Limawira Wisesa entered the Critical Power industry and became the
       exclusive distributor of Exide Electronics USA Uninterruptible Power
       Supply (UPS) systems in Indonesia. This milestone established the
       company's strong reputation in delivering reliable power protection
@@ -32,7 +32,7 @@ story:
     title: ICT Infrastructure
     description: >-
       Recognizing the growing demand for integrated information and
-      communication systems, Limawira Wisesa broadened its expertise into ICT
+      communication systems, PT. Limawira Wisesa broadened its expertise into ICT
       Infrastructure by introducing enterprise networking and structured cabling
       solutions from leading global manufacturers, including Allied Telesyn,
       Panduit, Alcatel, and AdventNet. This strategic expansion enabled the
@@ -41,7 +41,7 @@ story:
   - year: '2005'
     title: In-house R&D Division
     description: >-
-      Driven by a commitment to innovation, Limawira Wisesa established its own
+      Driven by a commitment to innovation, PT. Limawira Wisesa established its own
       Research & Development Division in 2005, complete with dedicated workshops
       and testing facilities. This investment enabled the company to design and
       manufacture specialized electrical protection systems tailored to unique
@@ -50,7 +50,7 @@ story:
   - year: Today
     title: Full-Scope System Integrator
     description: >-
-      Today, Limawira Wisesa has evolved into a comprehensive System Integrator,
+      Today, PT. Limawira Wisesa has evolved into a comprehensive System Integrator,
       delivering end-to-end solutions that span consultation, engineering
       design, procurement, installation, testing & commissioning, maintenance,
       and managed support services. Our expertise covers Data Centers, Critical

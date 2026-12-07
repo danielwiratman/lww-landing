@@ -217,13 +217,14 @@ export function HomeView({ tina, solutions, partners, clientNames, locale }: Pro
 
             <div className='flex flex-col gap-6'>
               {featuredPartner ? (
-                <div className='flex items-center gap-4 px-5 py-4 rounded-xl bg-white border border-brand/40'>
+                <div className='mx-auto flex w-fit max-w-full items-center justify-center px-6 py-4 rounded-xl bg-white border border-brand/40'>
                   {featuredPartner.logo ? (
-                    <div className='relative h-12 w-44'>
-                      <Image src={featuredPartner.logo} alt={featuredPartner.name} fill sizes='176px' className='object-contain' />
+                    <div className='relative h-16 w-56'>
+                      <Image src={featuredPartner.logo} alt={featuredPartner.name} fill sizes='224px' className='object-contain' />
                     </div>
-                  ) : null}
-                  <span className='text-lg md:text-xl font-bold text-ink'>{featuredPartner.name}</span>
+                  ) : (
+                    <span className='text-lg md:text-xl font-bold text-ink'>{featuredPartner.name}</span>
+                  )}
                 </div>
               ) : null}
 

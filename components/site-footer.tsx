@@ -43,13 +43,12 @@ export function SiteFooter({ global, locale }: Props) {
       <div className='container-x py-16'>
         <div className='grid gap-10 lg:grid-cols-[1.2fr_2fr] lg:gap-16'>
           <div>
-            <Link href='/' className='inline-block mb-5'>
+            <Link href='/' className='inline-block'>
               {}
-              <img src='/img/logo-light.svg' alt={site?.name ?? 'PT Limawira Wisesa'} className='h-12 w-auto' />
+              <img src='/img/lww-logo-cropped.jpg' alt={site?.name ?? 'PT Limawira Wisesa'} className='h-20 w-auto rounded bg-white p-2' />
             </Link>
-            <p className='text-sm text-white/90 leading-relaxed max-w-sm'>{footer?.blurb}</p>
 
-            <ul className='mt-6 space-y-2 text-sm text-white/85'>
+            <ul className='mt-4 space-y-2 text-sm text-white/85'>
               <li className='flex items-start gap-2'>
                 <svg
                   className='w-4 h-4 mt-0.5 shrink-0'
@@ -143,7 +142,7 @@ export function SiteFooter({ global, locale }: Props) {
                     {(column.links ?? [])
                       .filter((link): link is NonNullable<typeof link> => Boolean(link))
                       .map((link) => (
-                        <li key={link.url}>
+                        <li key={`${link.label}-${link.url}`}>
                           <Link href={localizeHref(link.url, locale)} className='text-white/80 hover:text-white transition'>
                             {link.label}
                           </Link>
