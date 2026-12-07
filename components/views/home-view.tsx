@@ -126,34 +126,6 @@ export function HomeView({ tina, solutions, partners, clientNames, locale }: Pro
         </div>
       </section>
 
-      {/* --------------------------- QUICK ICONS --------------------------- */}
-      {home.quickIcons?.items?.length ? (
-        <section className='border-y border-line bg-cream/40'>
-          <div className='container-x py-10'>
-            <p className='text-xs font-semibold tracking-[0.2em] uppercase text-ink-muted text-center mb-8'>{home.quickIcons.title}</p>
-            <ul className='grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4'>
-              {(home.quickIcons.items ?? [])
-                .filter((item): item is NonNullable<typeof item> => Boolean(item))
-                .map((item) => (
-                  <li key={item.url}>
-                    <Link
-                      href={localizeHref(item.url, locale)}
-                      className='group card flex flex-col items-center text-center gap-3 p-6 h-full hover:border-brand hover:-translate-y-1 transition-all'
-                    >
-                      {item.icon ? (
-                        <span className='w-14 h-14 rounded-lg bg-brand-50 text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition'>
-                          <img src={item.icon} alt='' className='w-8 h-8' />
-                        </span>
-                      ) : null}
-                      <span className='text-sm font-semibold text-ink leading-snug'>{item.label}</span>
-                    </Link>
-                  </li>
-                ))}
-            </ul>
-          </div>
-        </section>
-      ) : null}
-
       {/* ------------------------------ STATS ------------------------------ */}
       {home.stats?.length ? (
         <section className='bg-brand text-white'>

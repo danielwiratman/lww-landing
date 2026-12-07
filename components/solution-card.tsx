@@ -28,7 +28,6 @@ export function SolutionCard({ solution, href, learnMoreLabel }: Props) {
         )}
       </div>
       <div className='p-7 flex flex-col flex-1'>
-        {solution.product?.name ? <p className='text-xs font-semibold uppercase tracking-wider text-brand mb-2'>{solution.product.name}</p> : null}
         <h3 className='text-lg font-bold mb-2 group-hover:text-brand transition'>{solution.title}</h3>
         <p className='text-sm text-ink-muted leading-relaxed'>{solution.shortDescription}</p>
         <p className='mt-5 inline-flex items-center gap-1 text-sm font-semibold text-brand'>
