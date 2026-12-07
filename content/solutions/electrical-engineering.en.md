@@ -5,7 +5,7 @@ order: 4
 icon: bolt
 product:
   name: Rectifier
-  image: /img/solutions/product-mee.webp
+  image: /img/solutions/product-mee-hi.webp
 shortDescription: >-
   Mechanical & Electrical Engineering services for mechanical and electrical
   systems.

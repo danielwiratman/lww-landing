@@ -11,7 +11,6 @@ import { type Locale, localizeHref } from '@/lib/i18n';
 import type { HomeConnectionQuery } from '@/tina/__generated__/types';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useState } from 'react';
 import { useTina } from 'tinacms/dist/react';
 
 type Props = {
@@ -26,7 +25,6 @@ const statIcons = ['trophy', 'box', 'users', 'shield'];
 
 export function HomeView({ tina, solutions, partners, clientNames, locale }: Props) {
   const { data } = useTina(tina);
-  const [pickedPartner, setPickedPartner] = useState<{ name: string; previous: string; index: number } | null>(null);
   const home = data.homeConnection.edges?.[0]?.node;
 
   if (!home) return null;
@@ -36,20 +34,6 @@ export function HomeView({ tina, solutions, partners, clientNames, locale }: Pro
     .filter((slide): slide is NonNullable<typeof slide> => Boolean(slide?.image))
     .map((slide) => ({ image: slide.image, caption: slide.caption, alt: slide.alt }));
   const partnerItems = (partners?.partners ?? []).filter((item): item is NonNullable<typeof item> => Boolean(item));
-
-  const featuredName = pickedPartner?.name ?? partners?.featured?.name ?? null;
-  const featuredPartner = partnerItems.find((item) => item.name === featuredName) ?? null;
-
-  const gridPartners = partnerItems.filter((item) => item.name !== featuredName);
-  if (pickedPartner) {
-    const previous = partnerItems.find((item) => item.name === pickedPartner.previous);
-    const previousIndex = previous ? gridPartners.findIndex((item) => item.name === previous.name) : -1;
-    if (previous && previousIndex >= 0) {
-      gridPartners.splice(previousIndex, 1);
-      gridPartners.splice(Math.min(pickedPartner.index, gridPartners.length), 0, previous);
-    }
-  }
-  const visiblePartners = gridPartners.slice(0, 7);
 
   return (
     <>
@@ -187,41 +171,23 @@ export function HomeView({ tina, solutions, partners, clientNames, locale }: Pro
               ) : null}
             </div>
 
-            <div className='flex flex-col gap-6'>
-              {featuredPartner ? (
-                <div className='mx-auto flex w-fit max-w-full items-center justify-center px-6 py-4 rounded-xl bg-white border border-brand/40'>
-                  {featuredPartner.logo ? (
-                    <div className='relative h-16 w-56'>
-                      <Image src={featuredPartner.logo} alt={featuredPartner.name} fill sizes='224px' className='object-contain' />
-                    </div>
-                  ) : (
-                    <span className='text-lg md:text-xl font-bold text-ink'>{featuredPartner.name}</span>
-                  )}
-                </div>
-              ) : null}
-
-              <ul className='grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-3'>
-                {visiblePartners.map((partner, index) => (
-                  <li key={partner.name}>
-                    <button
-                      type='button'
-                      onClick={() => setPickedPartner({ name: partner.name, previous: featuredName ?? partner.name, index })}
-                      className='w-full h-full flex items-center justify-center p-3 rounded-lg bg-white border border-line hover:border-brand transition cursor-pointer'
-                    >
-                      {partner.logo ? (
-                        <div className='relative h-8 w-full'>
-                          <Image src={partner.logo} alt={partner.name} fill sizes='120px' className='object-contain' />
-                        </div>
-                      ) : (
-                        <span className='w-10 h-10 rounded bg-brand-50 text-brand flex items-center justify-center text-xs font-bold'>
-                          {partner.name.slice(0, 2).toUpperCase()}
-                        </span>
-                      )}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <ul className='grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-3'>
+              {partnerItems.map((partner) => (
+                <li key={partner.name}>
+                  <div className='w-full h-full flex items-center justify-center p-3 rounded-lg bg-white border border-line'>
+                    {partner.logo ? (
+                      <div className='relative h-8 w-full'>
+                        <Image src={partner.logo} alt={partner.name} fill sizes='120px' className='object-contain' />
+                      </div>
+                    ) : (
+                      <span className='w-10 h-10 rounded bg-brand-50 text-brand flex items-center justify-center text-xs font-bold'>
+                        {partner.name.slice(0, 2).toUpperCase()}
+                      </span>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </Reveal>
       ) : null}

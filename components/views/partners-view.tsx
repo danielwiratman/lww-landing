@@ -43,9 +43,7 @@ export function PartnersView({ tina, clientNames, locale }: Props) {
             .filter((partner): partner is NonNullable<typeof partner> => Boolean(partner))
             .map((partner) => (
               <li key={partner.name} className='card p-6 flex flex-col items-center justify-center text-center h-40 hover:border-brand transition'>
-                {partner.logo ? <img src={partner.logo} alt='' className='max-h-16 max-w-full object-contain mb-2' /> : null}
-                <p className='text-base font-bold'>{partner.name}</p>
-                {partner.category ? <p className='text-xs text-ink-muted mt-1'>{partner.category}</p> : null}
+                {partner.logo ? <img src={partner.logo} alt={partner.name} className='max-h-16 max-w-full object-contain' /> : null}
               </li>
             ))}
         </ul>
