@@ -5,7 +5,7 @@ title: PT Limawira Wisesa
 hero:
   eyebrow: Sejak 1985
   heading: Membangun Infrastruktur Digital Korporat & Solusi Critical Power
-  tagline: 'Selama lebih dari 40 tahun, PT. Limawira telah menjadi mitra tepercaya di bidang Infrastruktur Digital, Critical Power, dan Teknik Elektrikal, menghadirkan solusi inovatif melalui keunggulan engineering, dukungan siklus hidup yang responsif, dan komitmen teguh terhadap keberhasilan pelanggan.'
+  tagline: 'Selama lebih dari 40 tahun, PT. Limawira Wisesa telah menjadi mitra tepercaya di bidang Infrastruktur Digital, Critical Power, dan Teknik Elektrikal, menghadirkan solusi inovatif melalui keunggulan engineering, dukungan siklus hidup yang responsif, dan komitmen teguh terhadap keberhasilan pelanggan.'
   image: /img/electrical-engineer.jpg
   carousel:
     slides:
